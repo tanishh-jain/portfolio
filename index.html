@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Meta tags for SEO -->
+    <meta name="description"
+        content="Explore Tanish Jain's developer portfolio featuring front-end web development, video editing, entrepreneurship, and more. Contact Tanish at jaintanishh257@gmail.com for collaboration.">
+    <meta name="keywords"
+        content="Tanish Jain, Developer Portfolio, Web Development, Front-end Development, Video Editing, Entrepreneur, JavaScript, React, HTML, CSS">
+    <meta name="author" content="Tanish Jain">
+
+    <!-- Ensure the website is mobile-friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Open Graph Tags for social sharing -->
+    <meta property="og:title" content="Tanish Jain - Developer Portfolio">
+    <meta property="og:description"
+        content="Showcasing web development projects, video editing skills, and entrepreneurial ventures. Contact Tanish Jain for collaboration.">
+    <meta property="og:image" content="https://example.com/preview-image.jpg">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Tags for sharing on Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tanish Jain - Developer Portfolio">
+    <meta name="twitter:description"
+        content="Front-end web developer and entrepreneur. Explore Tanish's portfolio to see his work.">
+    <meta name="twitter:image" content="https://example.com/preview-image.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://example.com">
+
+    <!-- Preconnect for faster loading of external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="portfolio.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./New folder/logo.png">
+
+    <!-- Animate.css for animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LFC3Z7BVH2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-LFC3Z7BVH2');
+    </script>
+
+    <!-- Title for the page -->
+    <title>Tanish Jain - Front-end Developer & Entrepreneur</title>
+</head>
+
+<body>
+    <!-- Cursor Icon -->
+    <div id="custom-cursor">
+        <i class="fas fa-mouse-pointer"></i>
+    </div>
+    <!-- Initial effect for page load -->
+    <div id="TJContent">TJ</div>
+    <div id="backdrop" class="backdrop"></div>
+    <header>
+        <nav>
+            <div class="logo">Tanish's Portfolio</div>
+            <div class="menu-toggle" onclick="toggleMenu()">&#9776;</div> <!-- Hamburger Button -->
+            <div class="nav-links">
+                <ul class="main-menu">
+                    <li><a href="#" id="home-link"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#" id="aboutLink"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="#" id="serviceslink"><i class="fa-solid fa-briefcase"></i> Services</a></li>
+                    <li><a href="#" id="projectlink"><i class="fas fa-project-diagram"></i> Project</a></li>
+                    <li><a href="#" id="contactLink"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+
+        </nav>
+        <!-- Contact Modal -->
+        <div id="contactModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+                <p>You can reach out to me through any of the following methods:</p>
+
+                <ul>
+                    <li><i class="fas fa-envelope"></i> Email: <a
+                            href="mailto:jaintanishh257@gmail.com">jaintanishh257@gmail.com</a></li>
+                    <li><i class="fas fa-phone"></i> Phone: <i> +91-9654338441</i></li>
+                    <!-- Replace with your actual phone number -->
+                    <li><i class="fa-brands fa-linkedin"></i> LinkedIn: <a
+                            href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn Profile</a></li>
+                    <!-- Replace with your LinkedIn URL -->
+                    <li><i class="fab fa-instagram"></i> Instagram: <a href="https://www.instagram.com/yourprofile"
+                            target="_blank">Tanish Jain</a></li> <!-- Replace with your Instagram handle -->
+                </ul>
+
+                <p>If you have any questions or would like to discuss a project, feel free to contact me via email,
+                    phone, or social media. I look forward to connecting with you!</p>
+            </div>
+        </div>
+        <!-- Contact Modal End -->
+        <!-- About Modal -->
+        <div id="aboutModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <article>
+                    <h2><i class="fas fa-user"></i> About Me</h2>
+                    <br>
+                    <h3><i class="fas fa-laptop-code"></i> Front-End Web Developer:</h3>
+                    <p>Passionate about crafting visually stunning and user-friendly interfaces.</p>
+                    <br>
+                    <h3><i class="fas fa-seedling"></i> Startup Founder:</h3>
+                    <p>Founder of Mash Clothing, a sustainable fashion startup showcased at <a
+                            href="https://mydukaan.io/mashclothing">MaSh Website</a></p>
+                    <br>
+                    <h3><i class="fas fa-video"></i> Video Editor:</h3>
+                    <p>Skilled in weaving narratives and visuals together to create captivating stories.</p>
+                    <br>
+                    <h3><i class="fab fa-instagram"></i> Instagram Milestone:</h3>
+                    <p>Achieved a significant milestone of 100k followers on Instagram, sharing creative endeavors and
+                        insights.</p>
+                    <br>
+                    <h3><i class="fas fa-chart-line"></i> F&O Trader:</h3>
+                    <p>Driven by curiosity and a passion for innovation, always seeking new challenges and opportunities
+                        to grow both personally and professionally.</p>
+                    <br>
+                    <h3><i class="fas fa-paint-brush"></i> Graphic Designer:</h3>
+                    <p>Experienced in creating visually compelling designs, ranging from branding materials to digital
+                        graphics. Proficient in tools like Adobe Photoshop, Illustrator, and Canva to bring creative
+                        concepts to life.</p>
+                </article>
+            </div>
+        </div>
+        </div>
+        <!-- About Modal End -->
+        <!-- Services Modal -->
+        <div id="servicesModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <article>
+                    <h1 class="services-heading"><i class="fa-solid fa-briefcase"></i> Services</h1>
+                    <ul>
+                        <li><i class="fas fa-code"></i> <strong>Custom Website Development:</strong> Specializing in
+                            creating unique websites using both code and WordPress to meet specific client requirements.
+                        </li>
+                        <li><i class="fas fa-laptop-code"></i> <strong>Front-end Web Development:</strong> Crafting
+                            modern, responsive, and visually appealing user interfaces using React.js, Tailwind CSS, and
+                            JavaScript.</li>
+                        <li><i class="fas fa-paint-brush"></i> <strong>Graphic Design:</strong> Expertise in branding,
+                            digital design, and creating marketing materials using tools like Adobe Photoshop and
+                            Illustrator.</li>
+                        <li><i class="fas fa-video"></i> <strong>Video Editing:</strong> Producing engaging video
+                            content for social media and marketing campaigns, tailored to client goals.</li>
+                        <li><i class="fab fa-facebook"></i> <strong>Social Media Management:</strong> Managing and
+                            growing social media presence with strategic content planning and audience engagement.</li>
+                        <li><i class="fas fa-lightbulb"></i> <strong>Consultation for Startups:</strong> Guiding
+                            startups with innovative strategies, market insights, and actionable business plans.</li>
+                        <li><i class="fas fa-shopping-cart"></i> <strong>E-commerce Solutions:</strong> Developing
+                            scalable e-commerce platforms with seamless payment integration and user-friendly
+                            navigation.</li>
+                        <li><i class="fas fa-pen-fancy"></i> <strong>Content Creation:</strong> Crafting compelling
+                            blogs, articles, and marketing content to amplify brand messaging.</li>
+                        <li><i class="fas fa-bullseye"></i> <strong>Brand Strategy:</strong> Helping businesses define
+                            and strengthen their brand identity to stand out in the market.</li>
+                        <li><i class="fas fa-tshirt"></i> <strong>High-Quality T-Shirt Production:</strong> Providing
+                            affordable and customized t-shirt design and production services for brands and events.</li>
+                        <li><i class="fas fa-rocket"></i> <strong>Startup Ideas and Business Consulting:</strong>
+                            Offering innovative ideas and consulting services to help startups achieve sustainable
+                            growth.</li>
+                        <li><i class="fas fa-database"></i> <strong>Database Management:</strong> Streamlining data
+                            organization and ensuring efficient database management for web and mobile applications.
+                        </li>
+                        <li><i class="fas fa-tools"></i> <strong>Technical Support:</strong> Providing ongoing technical
+                            support and troubleshooting for websites and applications.</li>
+                        <li><i class="fas fa-chart-line"></i> <strong>SEO and Digital Marketing:</strong> Enhancing
+                            online visibility through strategic SEO practices and data-driven digital marketing
+                            campaigns.</li>
+                    </ul>
+                    <p>With a comprehensive suite of services, I aim to deliver innovative digital solutions tailored to
+                        your unique needs, ensuring impactful and measurable results for your business or personal
+                        brand.</p>
+                </article>
+            </div>
+        </div>
+        <!-- Services Modal End -->
+        <!-- Project Modal -->
+        <div id="ProjectModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <article>
+                    <h1><i class="fas fa-project-diagram"></i> Projects</h1>
+                    <ul>
+                        <li><i class="fas fa-globe"></i> <strong>Mash Clothing Website:</strong> Created a responsive
+                            e-commerce website using React.js, showcasing sustainable and trendy fashion products. Link:
+                            <a class="project-model-anchor-tag" href="https://mydukaan.io/mashclothing">MaSh Website</a>
+                        </li>
+
+                        <li><i class="fas fa-broadcast-tower"></i> <strong>Breaking News Website:</strong> Developed a
+                            real-time news platform using React.js, integrating APIs for live news updates with a clean,
+                            user-friendly interface.</li>
+
+                        <li><i class="fas fa-dumbbell"></i> <strong>Gym Website (Plex):</strong> Designed and
+                            implemented a responsive gym website using React.js and Tailwind CSS, featuring fitness
+                            programs, schedules, and member management.</li>
+
+                        <li><i class="fas fa-utensils"></i> <strong>Restaurant Website:</strong> Built a fully
+                            functional restaurant website using HTML, CSS, and JavaScript, featuring online menu
+                            browsing and reservation capabilities.</li>
+
+                        <li><i class="fas fa-pen"></i> <strong>Text Utils Website:</strong> Developed a tool for text
+                            manipulation using React.js, enabling features like case conversion, word count, and
+                            character count in a sleek interface.</li>
+
+                        <li><i class="fas fa-hotel"></i> <strong>Hotel Booking Website:</strong> Created a comprehensive
+                            hotel booking platform using React.js and Node.js, featuring search filters, room
+                            availability, and user authentication.</li>
+
+                        <li><i class="fas fa-book"></i> <strong>Notebook Website:</strong> Designed a React.js-based
+                            notebook platform for creating, organizing, and managing notes securely, integrating
+                            features like authentication and cloud storage.</li>
+                    </ul>
+                    <p>These projects highlight my expertise in modern web development technologies, user interface
+                        design, and the ability to deliver innovative solutions tailored to diverse requirements.</p>
+                </article>
+            </div>
+        </div>
+        <!-- Project Modal End -->
+    </header>
+    <main>
+        <!-- Section 1 : Hero Section -->
+        <section class="firstsection animate__animated">
+            <div class="leftsection">Hey! My name is <span class="white">Tanish</span> and I am a passionate <span
+                    id="element"></span>
+                <div class="button">
+                    <div class="cubic-button btn1" id="downloadButton">
+                        <div class="cubic-front">
+                            <!-- <i class="fas fa-download"></i>  -->                       
+                            Download Resume
+                        </div>
+                        <div class="cubic-back">
+                            <i class="fas fa-file-alt"></i> Get it Now!
+                        </div>
+                    </div>
+                    <div class="cubic-button btn2">
+                        <a href="https://github.com/tanish-jainnn">
+                            <div class="cubic-front">
+                                <i class="fab fa-github"></i> Visit GitHub
+                            </div>
+                            <div class="cubic-back">
+                                <i class="fas fa-external-link-alt"></i> Go to GitHub
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="rightsection">
+                <img src="./New folder/section-1-image.webp" alt="" width="90%">
+            </div>
+        </section>
+        <!-- Section 2: Work Experience -->
+        <section class="secondsection animate__animated">
+            <hr>
+            <h1><span id="element2"></span></h1>
+            <div class="box">
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/Lovepik_com-450035687-online project management .png"
+                        alt="">
+                    <div class="vertical-title">Project Development:</div>
+                    <div class="vertical-description">
+                        I've spearheaded projects like Netflix, Sling OTT, and Spotify, showcasing frontend development,
+                        database handling, and user authentication expertise.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/enterpreunership.png" alt="">
+                    <div class="vertical-title">Entrepreneurship</div>
+                    <div class="vertical-description">
+                        As Mash Clothing founder, I handled all aspects from startup to expansion, building revenue and
+                        managing challenges along the way.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/trading.png" alt="">
+                    <div class="vertical-title">Trading</div>
+                    <div class="vertical-description">
+                        My trading experience provided valuable insights into market strategies, allowing for consistent
+                        positive results while managing risks effectively.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/video editing.png" alt="">
+                    <div class="vertical-title">Video Editing & Social Media:</div>
+                    <div class="vertical-description">
+                        Through captivating content, I garnered 100k+ followers on Instagram, collaborating with brands
+                        and showcasing my video editing skills.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/coding.png" alt="">
+                    <div class="vertical-title">Coding Skills</div>
+                    <div class="vertical-description">
+                        I'm proficient in HTML, CSS, JavaScript, and Bootstrap, leveraging these skills in various
+                        projects to deliver innovative solutions.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/coding.png" alt="">
+                    <div class="vertical-title">Acmegrade Internship</div>
+                    <div class="vertical-description">
+                        My ACMEGRADE internship allowed me to explore web development and gain practical knowledge
+                        through a concise program.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/codsoft.png" alt="">
+                    <div class="vertical-title">CodSoft Internship</div>
+                    <div class="vertical-description">
+                        CodSoft enhanced my web development skills, focusing on building dynamic and responsive
+                        websites.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/cognifyz.png" alt="">
+                    <div class="vertical-title">Cognifyz Internship</div>
+                    <div class="vertical-description">
+                        I delved into advanced web development techniques and worked on innovative projects at Cognifyz.
+                    </div>
+                </div>
+                <div class="vertical one-div">
+                    <img class="image-top" src="./New folder/appsquadz.png" alt="">
+                    <div class="vertical-title">AppSquadz Training</div>
+                    <div class="vertical-description">
+                        I learned modern frameworks and tools to build robust applications during my AppSquadz training
+                        program.
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section 3: Skills -->
+        <section class="thirdsection animate__animated">
+            <hr>
+            <h1>Skills & Expertise</h1>
+            <div class="skills-container">
+                <!-- Existing skills -->
+                <div class="skill">
+                    <img src="./New folder/html-icon.png" alt="HTML Icon">
+                    <h3>HTML</h3>
+                    <p class="description">Structuring the web with clean, semantic, and accessible markup.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/css icon.png" alt="CSS Icon">
+                    <h3>CSS</h3>
+                    <p class="description">Styling the web with responsive, modern, and dynamic designs.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/js icon.png" alt="JavaScript Icon">
+                    <h3>JavaScript</h3>
+                    <p class="description">Bringing interactivity to websites using core JavaScript and frameworks.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/bootstrarp.png" alt="Bootstrap Icon">
+                    <h3>Bootstrap</h3>
+                    <p class="description">Building responsive and mobile-first sites faster with Bootstrap.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/wordpres.png" alt="WordPress Icon">
+                    <h3>WordPress</h3>
+                    <p class="description">Creating dynamic websites and managing content with ease.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/canva icon.png" alt="Canva Icon">
+                    <h3>Canva</h3>
+                    <p class="description">Designing eye-catching graphics and social media visuals effortlessly.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/digital marketing ng.png" alt="Digital Marketing Icon">
+                    <h3>Digital Marketing</h3>
+                    <p class="description">Growing online presence with targeted campaigns and SEO strategies.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/video editing.png" alt="Video Editing Icon">
+                    <h3>Video Editing</h3>
+                    <p class="description">Crafting engaging and visually appealing videos for various platforms.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/garphic desing.png" alt="Graphic Designing Icon">
+                    <h3>Graphic Designing</h3>
+                    <p class="description">Creating compelling visual designs for print and digital media.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/tailwinds css.png" alt="Tailwind CSS Icon">
+                    <h3>Tailwind CSS</h3>
+                    <p class="description">Utilizing a utility-first approach for rapid UI development.</p>
+                </div>
+                <div class="skill">
+                    <img src="./New folder/react.png" alt="React Icon">
+                    <h3>React</h3>
+                    <p class="description">Building modern, fast, and scalable web applications using React.</p>
+                </div>
+                <!-- New Figma skill -->
+                <div class="skill">
+                    <img src="./New folder/figma.png" alt="Figma Icon">
+                    <h3>Figma</h3>
+                    <p class="description">Designing sleek, user-friendly UI/UX prototypes and collaborating
+                        effectively.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Section 4: Projects -->
+        <section class="fourthsection animate__animated">
+            <hr>
+            <h1>Projects</h1>
+            <div class="container">
+                <!-- E-Commerce Website -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/MASH.jpg" alt="E-Commerce Website">
+                    <div class="card__content">
+                        <p class="card__title">E-Commerce Website (MaSh)</p>
+                        <p class="card__description">
+                            An online store platform for a variety of products, offering a secure checkout process,
+                            product reviews, and personalized recommendations.
+                        </p>
+                        <button class="card__button"><a href="https://mydukaan.io/mashclothing" target="_blank"
+                                style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+                <!-- News Website -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/news-wesbite png.png" alt="News Website">
+                    <div class="card__content">
+                        <p class="card__title">News Website</p>
+                        <p class="card__description">
+                            A comprehensive platform for the latest news articles, providing real-time updates,
+                            categorized news sections, and multimedia content.
+                        </p>
+                        <button class="card__button"><a href="new-news-app-tj.netlify.app" target="_blank"
+                                style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+                <!-- Gym Website -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/gym website logo.png" alt="Gym Website">
+                    <div class="card__content">
+                        <p class="card__title">Gym Website</p>
+                        <p class="card__description">
+                            A website designed for gym and fitness centers, showcasing services, class schedules,
+                            trainer profiles, and membership plans.
+                        </p>
+                        <button class="card__button"><a href="https://new-gym-website.netlify.app/" target="_blank"
+                                style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+                <!-- Restaurant -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/restaurant logo.png" alt="Restaurant Website">
+                    <div class="card__content">
+                        <p class="card__title">Restaurant</p>
+                        <p class="card__description">
+                            A website for a restaurant to showcase their menu, services, and reservations system,
+                            offering an engaging user experience.
+                        </p>
+                        <button class="card__button"><a href="https://crazy-restaurant.netlify.app/" target="_blank"
+                                style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+
+                <!-- Text-Utils App -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/favicon.png" alt="Text-Utils App">
+                    <div class="card__content">
+                        <p class="card__title">Text-Utils App</p>
+                        <p class="card__description">
+                            A utility app for text manipulation and analysis, offering features like text conversion,
+                            formatting, and analysis tools.
+                        </p>
+                        <button class="card__button"><a href="https://text-utils-app-react-js.netlify.app"
+                                target="_blank" style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+                <!-- Hotel-Booking App -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/Hotel-Booking-App.png" alt="Hotel-Booking App">
+                    <div class="card__content">
+                        <p class="card__title">Hotel-Booking App</p>
+                        <p class="card__description">
+                            A hotel booking app built with Node.js, MongoDB, Express.js, Tailwind CSS, and React.js,
+                            featuring seamless room selection and booking.
+                        </p>
+                        <button class="card__button"><a href="https://luxurious-hotel-site.netlify.app" target="_blank"
+                                style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+                <!-- iNoteBook App -->
+                <div class="card">
+                    <img class="card__image" src="./New folder/notebook-app.png" alt="iNoteBook App">
+                    <div class="card__content">
+                        <p class="card__title">iNoteBook App</p>
+                        <p class="card__description">
+                            A note-taking application built with React.js, Node.js, MongoDB, and Express.js, providing a
+                            fast and responsive user experience with cloud storage for user notes.
+                        </p>
+                        <button class="card__button"><a href="https://inotebook-react-new.netlify.app" target="_blank"
+                                style="color: white;">Live Demo</a></button>
+                        <!--  <button class="card__button secondary">Source Code</button>-->
+                    </div>
+                </div>
+
+                <!-- Add more projects in the same format -->
+            </div>
+
+            <hr>
+        </section>
+        <!-- blog section  -->
+        <section class="blog-section">
+            <h1 class="blog-title">Blog Section</h1>
+            <!-- Cube Container -->
+            <div class="cube-container">
+                <div class="cube">
+                    <div class="face front">
+                        <img src="./New Folder/web-development.png" alt="Web Development" class="face-image">
+                        <h2>Web Development</h2>
+                        <p>
+                            Passionate about front-end development, I have built projects using HTML, CSS, JavaScript,
+                            and Tailwind CSS.
+                            My focus lies in crafting responsive, interactive designs that enhance user experiences.
+                            Key Projects: Sling OTT, Gym Website, and Portfolio Website.
+                        </p>
+                    </div>
+                    <div class="face back">
+                        <img src="./New Folder/marekting.png" alt="Marketing" class="face-image">
+                        <h2>Marketing</h2>
+                        <p>
+                            Leveraged digital marketing strategies to grow an Instagram audience to 100k+ followers.
+                            Developed creative content, managed campaigns, and implemented analytics-driven insights to
+                            maximize engagement.
+                            Achievements: 100k+ Followers, 50+ Successful Campaigns.
+                        </p>
+                    </div>
+                    <div class="face right">
+                        <img src="./New Folder/internship.png" alt="Internship" class="face-image">
+                        <h2>Internship</h2>
+                        <p>
+                            Contributed to innovative projects during my internships at Cognifyz and CodeSoft.
+                            Specialized in delivering user-focused, responsive websites while enhancing performance and
+                            usability.
+                            Technologies Used: Bootstrap, JavaScript, and React.js.
+                        </p>
+                    </div>
+                    <div class="face left">
+                        <img src="./New Folder/enterpreunership.png" alt="Entrepreneurship" class="face-image">
+                        <h2>Entrepreneurship</h2>
+                        <p>
+                            Founded MaSh Clothing, successfully launching an eCommerce brand.
+                            Built a WordPress-based store, handling everything from development to marketing and
+                            customer engagement.
+                            Achievements: 500+ Sales, Offline and Online Presence.
+                        </p>
+                    </div>
+                    <div class="face top">
+                        <img src="./New Folder/content creation.png" alt="Content Creation" class="face-image">
+                        <h2>Content Creation</h2>
+                        <p>
+                            Edited over 400+ videos, utilizing storytelling techniques to captivate audiences.
+                            Built a strong social media presence, effectively promoting brands and increasing
+                            visibility.
+                            Platforms: Instagram, YouTube, and TikTok.
+                        </p>
+                    </div>
+                    <div class="face bottom">
+                        <img src="./New Folder/projects.png" alt="My Projects" class="face-image">
+                        <h2>My Projects</h2>
+                        <p>
+                            Showcased my technical expertise through standout projects like Sling OTT, a Gym Website,
+                            and a Portfolio Website.
+                            These projects highlight my ability to solve problems, create scalable solutions, and design
+                            engaging user interfaces.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Section 5: Contact Form -->
+        <section class="fifthsection animate__animated">
+            <hr>
+            <h1>Contact Us</h1>
+            <p class="contact-info">We would love to hear from you! Please fill out the form below and our team will
+                get back to you shortly.</p>
+
+            <article class="fifthsection-form">
+                <div class="form-container">
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91 9654338441</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>jaintanishh@257gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New Delhi, India</span>
+                        </div>
+                    </div>
+
+                    <form class="form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input required name="name" id="name" type="text" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input required name="email" id="email" type="email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea required id="message" name="message" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit-btn">Submit</button>
+                    </form>
+                    <p id="status"></p>
+                </div>
+                <aside class="fifthsection-form-image">
+                    <!-- Example placeholder image -->
+                    <img src="./New folder/contact-information-unscreen.gif" alt="Contact Image">
+                </aside>
+            </article>
+
+        </section>
+    </main>
+    <footer>
+        <div class="footer-section">
+            <div class="footer">
+                <div class="footer-first">Tanish's Developer Portfolio</div>
+                <div class="footer-second">
+                    <ul>
+                        <li><img src="./New folder/pngegg (10).png" class="icon"><a href="#home-link" id="home">Home</a>
+                        </li>
+                        <li><img src="./New folder/pngegg (11).png" class="icon"><a href="#">About</a></li>
+                        <li><img src="./New folder/pngegg (12).png" class="icon"><a href="#">Services</a></li>
+                        <li><img src="./New folder/pngegg (13).png" class="icon"><a href="#">Contact </a></li>
+                        <li><img src="./New folder/pngwing.com (1).png" class="icon"><a
+                                href="https://www.instagram.com/____tanish_jain">Instagram</a></li>
+                        <li><img src="./New folder/pngwing.com (2).png" class="icon"><a
+                                href="https://www.linkedin.com/in/tanish-jain-2b374027a">LinkedIn</a></li>
+                        <li><img src="./New folder/pngwing.com (3).png" class="icon"><a
+                                href="mailto:jaintanishh@gmail.com">Email</a>
+                        </li>
+                        <li><img src="./New folder/twitter.png" class="icon"><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-fourth">
+                    <h4>Quick Contact</h4>
+                    <form action="contact_form.php" method="POST">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+                <div class="footer-fifth">
+                    <h4>Newsletter Subscription</h4>
+                    <form action="subscribe.php" method="POST">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-rights">Copyright &#169; tanishsportfolio.com | All Rights Reserved</div>
+        </div>
+    </footer>
+    <!-- External Scripts -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="portfolio.js"></script>
+    <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init("2TlG4HOvI1Msx9VZD");  // Replace with your EmailJS Public Key
+        })();
+    </script>
+    <!-- Inline Scripts -->
+    <script>
+        // Typed.js animations
+        var typed = new Typed('#element', {
+            strings: ['Business man', 'Trader', 'Video Editor', 'Web-Developer'],
+            typeSpeed: 60,
+        });
+        var typed2 = new Typed('#element2', {
+            strings: ['Work Experience'],
+            typeSpeed: 600,
+        });
+
+        // Modal functionality
+        var aboutModal = document.getElementById("aboutModal");
+        var contactModal = document.getElementById("contactModal");
+        var servicesModal = document.getElementById("servicesModal");
+        var ProjectModal = document.getElementById("ProjectModal");
+
+        var aboutLink = document.getElementById("aboutLink");
+        var contactLink = document.getElementById("contactLink");
+        var projectlink = document.getElementById("projectlink");
+        var serviceslink = document.getElementById("serviceslink");
+        var span = document.getElementsByClassName("close");
+
+        // Open modals
+        aboutLink.onclick = function () {
+            aboutModal.style.display = "block";
+        }
+
+        contactLink.onclick = function () {
+            contactModal.style.display = "block";
+        }
+        projectlink.onclick = function () {
+            ProjectModal.style.display = "block";
+        }
+        serviceslink.onclick = function () {
+            servicesModal.style.display = "block";
+        }
+
+        // Close modals
+        for (var i = 0; i < span.length; i++) {
+            span[i].onclick = function () {
+                aboutModal.style.display = "none";
+                contactModal.style.display = "none";
+                servicesModal.style.display = "none";
+                ProjectModal.style.display = "none";
+            }
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function (event) {
+            if (event.target == aboutModal || event.target == contactModal || event.target == ProjectModal || event.target == servicesModal) {
+                aboutModal.style.display = "none";
+                contactModal.style.display = "none";
+                servicesModal.style.display = "none";
+                ProjectModal.style.display = "none";
+            }
+        }
+
+        // Reload page when clicking Home link
+        document.getElementById('home-link').addEventListener('click', function (event) {
+            event.preventDefault();
+            location.reload();
+        });
+
+        // Download Resume functionality
+        document.getElementById('downloadButton').addEventListener('click', function () {
+            var resumeUrl = 'Tanish Jain Resume.pdf';
+            var link = document.createElement('a');
+            link.href = resumeUrl;
+            link.download = 'Tanish Jain.pdf';
+            link.click();
+        });
+
+        // Toggle mobile menu
+        function toggleMenu() {
+            var navLinks = document.querySelector('.nav-links ul');
+            navLinks.classList.toggle('active');
+        }
+
+        // TJ effect on page load
+        document.addEventListener('DOMContentLoaded', function () {
+            var TJContent = document.getElementById('TJContent');
+            var backdrop = document.getElementById('backdrop');
+
+            setTimeout(function () {
+                TJContent.classList.add('fade-out');
+                backdrop.classList.add('fade-out');
+
+                setTimeout(function () {
+                    backdrop.style.display = 'none';
+                }, 500);
+            }, 3000);
+
+            var anchorLinks = document.querySelectorAll('a');
+            anchorLinks.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    TJContent.classList.add('fade-out');
+                    backdrop.classList.add('fade-out');
+
+                    setTimeout(function () {
+                        backdrop.style.display = 'none';
+                    }, 500);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
